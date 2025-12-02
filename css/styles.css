@@ -1,0 +1,4 @@
+body { max-width: 800px; margin: 0 auto; font-family: Arial, sans-serif; line-height: 1.6; }
+nav a { margin-right: 12px; text-decoration: none; }
+form div { margin-bottom: 12px; }
+input, textarea { width: 100%; padding: 8px; }
